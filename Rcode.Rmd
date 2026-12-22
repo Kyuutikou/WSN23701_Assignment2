@@ -1,7 +1,32 @@
 ---
 title: "Assignment 2"
-author: " 馳弘 弓"
-output: pdf_document
+author: ' 馳弘 弓'
+output:
+  pdf_document:
+    latex_engine: xelatex
+    
 ---
 
 ## Plotting some data 
+```{r plot, warning=FALSE}
+library(datasets)
+library(ggplot2)
+data("airquality")
+data <- airquality
+
+save.gg <-
+ggplot(data, aes(y = Wind)) +
+  geom_boxplot(fill = "green") +
+  labs(y = "Wind")+
+
+theme_classic() + 
+theme(text = element_text(size=20))
+
+print(save.gg)
+
+ggsave(
+    plot     = save.gg,
+    filename = "Figures/myggplot.png",
+    bg       = "transparent"
+)
+```
