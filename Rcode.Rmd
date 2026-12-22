@@ -1,7 +1,0 @@
----
-title: "Assignment 2"
-author: " 馳弘 弓"
-output: pdf_document
----
-
-## Plotting some data 
